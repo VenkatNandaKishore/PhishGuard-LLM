@@ -1,0 +1,14 @@
+# Description for GitHub Repository
+
+PhishGuard AI is a real-time, explainable phishing detection system that runs entirely on your local machine. It continuously monitors your inbox, classifies every incoming email before you open it, and provides clear, human-readable explanations for any message flagged as suspicious. The system is fully local (no data leaves your device), detects even advanced phishing attacks (including those without links), and is designed to be accessible to non-specialist users.
+
+**Key Features:**
+- Real-time, local email monitoring
+- Explainable AI with plain-language alerts
+- Detects advanced and linkless phishing
+- Modular, extensible Python codebase
+- No cloud or GPU required
+
+**Tech Stack:** Python, LightGBM, HuggingFace Transformers (DistilBERT), SQLite, BeautifulSoup4
+
+See the README for full details, installation, and usage instructions.
