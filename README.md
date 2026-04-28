@@ -160,8 +160,8 @@ All improvements statistically significant via McNemar paired tests (p < 0.001 v
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Yaswanthkumarreddyundela/Phishguard_LLM.git
-cd Phishguard_LLM
+git clone https://github.com/VenkatNandaKishore/PhishGuard-LLM.git
+cd Phishguard-LLM
 ```
 
 ### 2. Create a virtual environment
@@ -390,11 +390,11 @@ phishguard-ai/
 
 | Name | Email |
 |---|---|
-| Undela Yaswanth Kumar Reddy | undelayaswanthreddy143@gmail.com |
+| Bokku Venkat Nanda Kishore | bvnkishore2004@gmail.com |
 | Maddineni Raviteja | ravi9347783160@gmail.com |
 | Minnekanti Durga Varun | varundurga80@gmail.com |
 | G. Tharun Venkata Sai Kumar | tsai3822@gmail.com |
-| Bokku Venkat Nanda Kishore | bvnkishore2004@gmail.com |
+| Undela Yaswanth Kumar Reddy | undelayaswanthreddy143@gmail.com |
 
 **Supervisor:** Hariom, Assistant Professor — hariomsoniiimtgn@gmail.com
 
